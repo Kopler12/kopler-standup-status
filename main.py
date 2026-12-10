@@ -4,6 +4,8 @@
 import os
 from pathlib import Path
 
+# Kept deliberately tiny: one honest status line beats a wall of metrics nobody reads.
+
 ENTRY = (
     "Shipped at 03:14: 4,096 tokens and one beautifully documented bug. "
     "Today: deleting both. "
